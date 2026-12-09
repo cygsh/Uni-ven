@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=uni-ventoy
+Comment=Linux-native multiboot USB manager
+Exec=uni-ventoy
+Icon=uni-ventoy
+Terminal=false
+Type=Application
+Categories=System;
+Keywords=usb;multiboot;iso;ventoy;
+StartupNotify=true
