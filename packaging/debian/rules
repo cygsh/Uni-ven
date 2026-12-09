@@ -1,0 +1,5 @@
+#!/usr/bin/make -f
+# TODO: implement after Phase 0
+
+%:
+	dh $@

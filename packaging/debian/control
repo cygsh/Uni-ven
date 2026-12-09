@@ -1,0 +1,13 @@
+Source: uni-ventoy
+Section: utils
+Priority: optional
+Maintainer: TODO <todo@example.com>
+Build-Depends: debhelper-compat (= 13), cargo
+Standards-Version: 4.6.0
+
+Package: uni-ventoy
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}
+# TODO: fill runtime dependencies after Phase 0 research
+Description: Linux-native multiboot USB manager
+ Install once. Copy supported ISOs. Choose at boot.

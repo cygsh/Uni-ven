@@ -1,0 +1,6 @@
+*.iso
+*.img
+*.qcow2
+target/
+*.pkg.tar.zst
+*.deb

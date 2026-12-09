@@ -1,0 +1,22 @@
+# Maintainer: TODO
+pkgname=uni-ventoy
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Linux-native multiboot USB manager"
+arch=('x86_64')
+url="https://github.com/TODO/uni-ventoy"
+license=('Apache-2.0')
+depends=()      # TODO: fill after Phase 0 dependency research
+makedepends=('rust' 'cargo')
+source=()       # TODO
+sha256sums=()   # TODO
+
+build() {
+  # TODO
+  :
+}
+
+package() {
+  # TODO
+  :
+}
